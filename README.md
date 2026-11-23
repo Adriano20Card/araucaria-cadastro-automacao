@@ -56,4 +56,4 @@ Linhas com campo obrigatório vazio ou dimensão inválida recebem `ERRO` na col
 
 ## Equipe
 
-Adriano Cardoso Junior, Yuri Ruan Pereira, Max Leopoldo Wiess da Silve e Lucas Gabriel Jungles da Silva.
+Adriano Cardoso Junior, Yuri Ruan Pereira, Max Leopoldo Weiss da Silva e Lucas Gabriel Jungles da Silva.

@@ -1,9 +1,5 @@
 # Plano de commits e Pull Requests
 
-Cada integrante deve fazer os commits com a própria conta do GitHub, em uma branch própria, e abrir um Pull Request que seja revisado por outra pessoa da equipe. Assim, o histórico do repositório mostra o trabalho real de cada um e a revisão em pares citada nos relatórios.
-
-## Ordem sugerida
-
 | Ordem | Integrante | Branch | Arquivos | Mensagens de commit | Revisão por |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Adriano | `main` | `README.md` inicial, `docs/backlog.md` | `chore: cria repositório e estrutura de pastas` / `docs: adiciona backlog e definição de pronto` | Adriano |
@@ -25,5 +21,3 @@ git add src/Config.gs src/Main.gs src/Importacao.gs
 git commit -m "feat: importa fichas da planilha padronizada (RF01)"
 git push -u origin feature/rf01-importacao
 ```
-
-Depois, abra o Pull Request no GitHub, peça a revisão e faça o merge na `main`.

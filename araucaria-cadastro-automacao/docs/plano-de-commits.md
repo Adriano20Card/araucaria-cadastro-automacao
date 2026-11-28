@@ -27,7 +27,3 @@ git push -u origin feature/rf01-importacao
 ```
 
 Depois, abra o Pull Request no GitHub, peça a revisão e faça o merge na `main`.
-
-## O que mostrar no vídeo
-
-Abra a aba **Pull Requests** (com ao menos um PR revisado e aprovado) e a aba **Commits**, mostrando autores diferentes. Se quiser, comente uma revisão feita entre dois integrantes.

@@ -10,8 +10,6 @@
 | 6 | Adriano | `docs/readme-e-fluxo` | `README.md`, `docs/fluxo-to-be.md` | `docs: documenta uso, requisitos e fluxo desejado` | Adriano |
 | 7 | Adriano | `docs/retrospectivas` | `docs/sprints.md` | `docs: registra retrospectivas das sprints` | Adriano |
 
-Para a ordem 1, suba primeiro o README e a estrutura na branch `main`; nas demais, use Pull Requests.
-
 ## Comandos
 
 ```
